@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+vault.db
+.salt
+.env
+venv/
+.venv/
